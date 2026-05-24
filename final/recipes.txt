@@ -1,0 +1,37 @@
+Banana Pancake|banana,flour,egg,milk,sugar|20|Medium
+Cheese Omelette|egg,cheese,butter,salt|10|Easy
+Avocado Toast|bread,avocado,egg,salt|10|Easy
+Fruit Yogurt Bowl|banana,apple,yogurt,honey|8|Easy
+Peanut Butter Toast|bread,peanut butter,banana|7|Easy
+Mushroom Omelette|egg,mushroom,butter,salt|12|Easy
+Egg Mayo Sandwich|bread,egg,mayonnaise,lettuce|12|Easy
+Apple Pancake|apple,flour,egg,milk,sugar|22|Medium
+Breakfast Rice Bowl|rice,egg,soy sauce,seaweed|10|Easy
+Ham Cheese Toast|bread,ham,cheese,butter|10|Easy
+Tomato Scrambled Eggs|tomato,egg,salt,butter|12|Easy
+Oatmeal Bowl|oats,milk,banana,honey|10|Easy
+Tomato Pasta|tomato,pasta,cheese,salt|20|Easy
+Egg Fried Rice|rice,egg,soy sauce,spring onion|15|Easy
+Tuna Sandwich|bread,tuna,mayonnaise,lettuce|10|Easy
+Chicken Wrap|chicken,tortilla,lettuce,tomato,cheese|20|Medium
+Veggie Wrap|tortilla,lettuce,tomato,cucumber,cheese|15|Easy
+Cheese Quesadilla|tortilla,cheese,butter|10|Easy
+Spicy Tuna Rice|rice,tuna,mayonnaise,chili sauce|12|Easy
+Garlic Butter Noodles|noodles,butter,garlic,salt|15|Easy
+Chicken Fried Rice|rice,chicken,egg,soy sauce,carrot|20|Medium
+Potato Pancake|potato,egg,flour,salt|25|Medium
+Chicken Tomato Rice|chicken,rice,tomato,onion,salt|30|Medium
+Vegetable Stir Fry|broccoli,carrot,onion,soy sauce,garlic|20|Medium
+Chicken Salad|chicken,lettuce,tomato,cucumber|25|Medium
+Vegetable Soup|carrot,potato,onion,salt,water|35|Medium
+Beef Noodles|beef,noodles,soy sauce,onion|40|Hard
+Creamy Pasta|pasta,milk,cheese,butter,garlic|25|Medium
+Tomato Soup|tomato,onion,garlic,salt,water|25|Easy
+Chicken Potato Stew|chicken,potato,carrot,onion,salt|45|Hard
+Garlic Tomato Pasta|pasta,tomato,garlic,olive oil,salt|20|Easy
+Chicken Noodle Soup|chicken,noodles,carrot,onion,water|35|Medium
+Beef Rice Bowl|beef,rice,onion,soy sauce,egg|35|Hard
+Curry Chicken Rice|chicken,rice,potato,carrot,curry powder|40|Hard
+Mushroom Pasta|pasta,mushroom,garlic,cheese,milk|25|Medium
+Tomato Egg Noodles|tomato,egg,noodles,salt|18|Easy
+Simple Toast|bread,butter,salt|15|Easy
